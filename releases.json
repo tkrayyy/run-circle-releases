@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "brand": "Nike",
+      "model": "Apex",
+      "region": "unknown",
+      "releaseDate": null,
+      "releasePeriod": "Januar 2027",
+      "datePrecision": "month",
+      "availableInDE": false,
+      "availabilityProofUrl": null,
+      "sourceUrl": "https://about.nike.com/de/newsroom/releases/introducing-nike-apex-the-next-leap-in-marathon-speed",
+      "verifiedAt": "2026-12-02T09:04:34Z"
+    },
+    {
+      "brand": "Nike",
+      "model": "Swooshfly",
+      "region": "CN",
+      "releaseDate": null,
+      "releasePeriod": "Februar 2027",
+      "datePrecision": "month",
+      "availableInDE": false,
+      "availabilityProofUrl": null,
+      "sourceUrl": "https://about.nike.com/de/newsroom/releases/nike-swooshfly-selbstbewusst-an-den-start",
+      "verifiedAt": "2026-12-02T09:04:34Z"
+    },
+    {
+      "brand": "Nike",
+      "model": "Vomero 19",
+      "region": "unknown",
+      "releaseDate": null,
+      "releasePeriod": "März 2027",
+      "datePrecision": "month",
+      "availableInDE": false,
+      "availabilityProofUrl": null,
+      "sourceUrl": "https://about.nike.com/de/newsroom/releases/nike-vomero-19-und-vaporfly-5-neue-lauftechnologie-furs-tagliche-training-und-den-wettkampf",
+      "verifiedAt": "2026-12-02T09:04:34Z"
+    },
+    {
+      "brand": "Nike",
+      "model": "Swooshfly",
+      "region": "global",
+      "releaseDate": null,
+      "releasePeriod": "Frühjahr 2027",
+      "datePrecision": "season",
+      "availableInDE": false,
+      "availabilityProofUrl": null,
+      "sourceUrl": "https://about.nike.com/de/newsroom/releases/nike-swooshfly-selbstbewusst-an-den-start",
+      "verifiedAt": "2026-12-02T09:04:34Z"
+    },
+    {
+      "brand": "Nike",
+      "model": "Vaporfly 5",
+      "region": "unknown",
+      "releaseDate": null,
+      "releasePeriod": "Herbst 2027",
+      "datePrecision": "season",
+      "availableInDE": false,
+      "availabilityProofUrl": null,
+      "sourceUrl": "https://about.nike.com/de/newsroom/releases/nike-vomero-19-und-vaporfly-5-neue-lauftechnologie-furs-tagliche-training-und-den-wettkampf",
+      "verifiedAt": "2026-12-02T09:04:34Z"
+    },
+    {
+      "brand": "adidas",
+      "model": "Adizero EVO SL 2",
+      "region": "global",
+      "releaseDate": "2026-12-01",
+      "releasePeriod": null,
+      "datePrecision": "day",
+      "availableInDE": false,
+      "availabilityProofUrl": null,
+      "sourceUrl": "https://news.adidas.com/running/the-next-evolution-of-fast--adidas-introduces-adizero-evo-sl-2/s/2d388d22-06eb-437d-b651-2c28f8ad55ed",
+      "verifiedAt": "2026-12-02T09:04:34Z"
+    }
+  ]
+}
